@@ -57,13 +57,13 @@ logo:
 
 favicon:
   desktop:
-    url: /images/favicon.svg
+    url: /images/favicon.ico
     gravatar: false
   android:
-    url: /images/favicon.svg
+    url: /images/favicon-192.png
     gravatar: false
   apple:
-    url: /images/favicon.svg
+    url: /images/favicon-180.png
     gravatar: false
 
 colorscheme: dark
