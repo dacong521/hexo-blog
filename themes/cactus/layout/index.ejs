@@ -1,19 +1,10 @@
 <%
   var profile   = site.data.profile || {}
-  var skills    = profile.skills || []
   var nowItems  = profile.now || []
   var projects  = site.data.projects
   var socials   = theme.social_links || []
   var postCount = (theme.posts_overview && theme.posts_overview.post_count) || 3
 %>
-<!-- ===== 关于我（个人名片已移到「关于」页） ===== -->
-<% if (profile.bio) { %>
-<section class="profile-section">
-  <span class="h1">关于我</span>
-  <div class="profile-bio"><%- markdown(profile.bio) %></div>
-</section>
-<% } %>
-
 <!-- ===== 现在 ===== -->
 <% if (nowItems.length) { %>
 <section class="profile-section">
@@ -23,18 +14,6 @@
       <li><span><%= item %></span></li>
     <% }) %>
   </ul>
-</section>
-<% } %>
-
-<!-- ===== 技能栈 ===== -->
-<% if (skills.length) { %>
-<section class="profile-section">
-  <span class="h1">技能栈</span>
-  <div class="profile-chips">
-    <% skills.forEach(function(skill) { %>
-      <span class="chip"><%= skill %></span>
-    <% }) %>
-  </div>
 </section>
 <% } %>
 
