@@ -1,6 +1,6 @@
 # 「项目」页（/projects/）与首页「在做的东西」共用这份数据
 # 字段：name 名称、url 链接（外链会自动新窗口打开）、desc 一句话介绍、tag 小标签（可省略）
-- name: 阿豆的小站
+- name: 布点的布吉岛
   url: https://blog.budian.top
   desc: 你现在看到的这个站点，Hexo 8 + Cactus 主题，首页和个人名片都按自己的习惯改过。
   tag: 主站

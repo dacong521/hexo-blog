@@ -49,8 +49,8 @@ error_404:
 
 logo:
   enabled: true
-  width: 42
-  height: 42
+  width: 48
+  height: 48
   url: /images/logo.jpg
   gravatar: false
   grayout: false
