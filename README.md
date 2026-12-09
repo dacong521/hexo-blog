@@ -1,4 +1,4 @@
-# 阿豆的小站 · Hexo + Cactus
+# 布点的布吉岛 · Hexo + Cactus
 
 基于 [Hexo](https://hexo.io) + [hexo-theme-cactus](https://github.com/probberechts/hexo-theme-cactus) 的个人博客，首页是一个个人单页（头像、简介、最近在做、技能栈、精选文章、项目、联系方式）。
 
