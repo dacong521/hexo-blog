@@ -1,0 +1,3 @@
+# GitHub Pages 构建时使用的覆盖配置（站点挂在 /hexo-blog/ 子路径下）
+root: /hexo-blog/
+url: https://dacong521.github.io/hexo-blog

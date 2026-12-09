@@ -1,0 +1,133 @@
+##############################################################################
+# Content
+##############################################################################
+
+# 导航菜单：键名对应 languages/zh-CN.yml 中的 nav.*，可在中文语言包里改文案
+nav:
+  home: /
+  articles: /archives/
+  about: /about/
+
+# 社交媒体：icon 用 Font Awesome 名称，mail 是特例
+social_links:
+  - icon: github
+    label: GitHub
+    link: https://github.com/
+  - icon: mail
+    label: 邮箱
+    link: mailto:hello@example.com
+  - icon: rss
+    label: RSS
+    link: /atom.xml
+
+# 首页单页里展示的「精选文章」条数
+posts_overview:
+  show_all_posts: false
+  post_count: 3
+  sort_updated: false
+
+archive:
+  sort_updated: false
+
+post:
+  show_updated: false
+
+copyright:
+  start_year: 2026
+  end_year:
+
+error_404:
+  enabled: true
+  title: "404 · 页面走丢了"
+  description: "这个地址上什么都没有，回到首页看看吧。"
+
+
+##############################################################################
+# Look and Feel
+##############################################################################
+
+logo:
+  enabled: true
+  width: 42
+  height: 42
+  url: /images/logo.svg
+  gravatar: false
+  grayout: false
+
+favicon:
+  desktop:
+    url: /images/favicon.svg
+    gravatar: false
+  android:
+    url: /images/favicon.svg
+    gravatar: false
+  apple:
+    url: /images/favicon.svg
+    gravatar: false
+
+colorscheme: dark
+
+page_width: 46
+
+
+##############################################################################
+# Miscellaneous
+##############################################################################
+
+rss: /atom.xml
+
+open_graph:
+  fb_app_id:
+  fb_admins:
+  twitter_id:
+  google_plus:
+
+
+##############################################################################
+# Plugins
+##############################################################################
+
+mathjax:
+  enabled: false
+
+disqus:
+  enabled: false
+  shortname:
+
+utterances:
+  enabled: false
+  repo: owner/repo
+  issue_term: pathname
+  label: Comment
+  theme: github-dark
+
+google_analytics:
+  enabled: false
+  id:
+
+baidu_analytics:
+  enabled: false
+  id:
+
+cloudflare_analytics:
+  enabled: false
+  id:
+
+umami_analytics:
+  enabled: false
+  id:
+  host:
+  script_name:
+
+gravatar:
+  email:
+  hash:
+
+# 前端库走 CDN：仓库里不存放字体等二进制文件，GitHub Pages 上也能正常显示图标
+cdn:
+  enable: true
+  jquery: https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js
+  clipboard: https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js
+  font_awesome: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+  justified_gallery_css: https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/css/justifiedGallery.min.css
+  justified_gallery_js: https://cdnjs.cloudflare.com/ajax/libs/justifiedGallery/3.8.1/js/jquery.justifiedGallery.min.js

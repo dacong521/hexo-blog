@@ -1,0 +1,29 @@
+# 首页「个人单页」的内容都放在这里，改完 `hexo server` 刷新即可看到效果
+
+name: 阿豆
+role: 采购员 · 电脑折腾爱好者
+avatar: /images/avatar.svg
+tagline: 在供应链里搬砖，在终端里折腾。
+status: 正在折腾 Hexo 主题和 Twikoo 评论
+
+bio: |
+  白天做原材料采购，盯价格、盯交期、盯供应商；晚上回家打开终端，折腾 Linux、Docker、软路由和各种博客系统。
+
+  这里是一个安静的记录地：写踩过的坑、折腾过的配置，也写一点生活。技术内容尽量给出可以直接复制的命令和解释，少讲玄学。
+
+skills:
+  - Hexo
+  - VitePress
+  - Linux
+  - Docker
+  - Git
+  - Markdown
+  - 1Panel
+  - Twikoo
+  - Samba
+  - Jellyfin
+
+now:
+  - 把这套 Hexo + Cactus 站点改造成个人单页，顺手整理旧的笔记
+  - 用 1Panel 托管家里的媒体库和自动备份
+  - 给博客加上评论区，先跑通 Twikoo

@@ -1,0 +1,117 @@
+<%
+  var profile   = site.data.profile || {}
+  var skills    = profile.skills || []
+  var nowItems  = profile.now || []
+  var projects  = site.data.projects
+  var socials   = theme.social_links || []
+  var postCount = (theme.posts_overview && theme.posts_overview.post_count) || 3
+%>
+<!-- ===== 个人单页 · 头部 ===== -->
+<section class="profile-head">
+  <% if (profile.avatar) { %>
+    <img class="profile-avatar" src="<%- url_for(profile.avatar) %>" alt="<%= profile.name %>">
+  <% } %>
+  <div class="profile-intro">
+    <p class="profile-prompt">~ $ whoami</p>
+    <h2 class="profile-name"><%= profile.name || config.author %></h2>
+    <% if (profile.role) { %>
+      <p class="profile-role"><%= profile.role %></p>
+    <% } %>
+    <% if (profile.tagline) { %>
+      <p class="profile-tagline"><%= profile.tagline %></p>
+    <% } %>
+    <% if (profile.status) { %>
+      <p class="profile-status"><span class="profile-dot"></span><%= profile.status %></p>
+    <% } %>
+  </div>
+</section>
+
+<div class="profile-actions">
+  <a class="profile-btn" href="<%- url_for(theme.nav.articles || '/archives/') %>">读文章</a>
+  <a class="profile-btn profile-btn-ghost" href="<%- url_for(theme.nav.about || '/about/') %>">关于我</a>
+</div>
+
+<!-- ===== 关于我 ===== -->
+<% if (profile.bio) { %>
+<section class="profile-section">
+  <span class="h1">关于我</span>
+  <div class="profile-bio"><%- markdown(profile.bio) %></div>
+</section>
+<% } %>
+
+<!-- ===== 现在 ===== -->
+<% if (nowItems.length) { %>
+<section class="profile-section">
+  <span class="h1">最近在做什么</span>
+  <ul class="profile-now">
+    <% nowItems.forEach(function(item) { %>
+      <li><span><%= item %></span></li>
+    <% }) %>
+  </ul>
+</section>
+<% } %>
+
+<!-- ===== 技能栈 ===== -->
+<% if (skills.length) { %>
+<section class="profile-section">
+  <span class="h1">技能栈</span>
+  <div class="profile-chips">
+    <% skills.forEach(function(skill) { %>
+      <span class="chip"><%= skill %></span>
+    <% }) %>
+  </div>
+</section>
+<% } %>
+
+<!-- ===== 精选文章 ===== -->
+<section class="profile-section" id="writing">
+  <span class="h1"><a href="<%- url_for(theme.nav.articles || '/archives/') %>">精选文章</a></span>
+  <% var showPosts = site.posts.sort('date', 'desc').limit(postCount) %>
+  <% if (showPosts.length) { %>
+  <ul class="post-list">
+    <% showPosts.each(function(post) { %>
+      <li class="post-item">
+        <%- partial('_partial/post/date', { post: post, class_name: 'meta' }) %>
+        <span><%- partial('_partial/post/title', { post: post, index: true, class_name: '' }) %></span>
+      </li>
+    <% }) %>
+  </ul>
+  <% } else { %>
+    <p class="profile-muted">还没有文章，去 <code>source/_posts</code> 里写下第一篇吧。</p>
+  <% } %>
+</section>
+
+<!-- ===== 项目 ===== -->
+<% if (projects && projects.length) { %>
+<section class="profile-section">
+  <span class="h1">在做的东西</span>
+  <ul class="project-list">
+    <% projects.forEach(function(item) { %>
+      <li class="project-item">
+        <a href="<%- item.url %>"><%= item.name %></a>: <%- markdown(item.desc) %>
+      </li>
+    <% }) %>
+  </ul>
+</section>
+<% } %>
+
+<!-- ===== 联系我 ===== -->
+<% if (socials.length) { %>
+<section class="profile-section" id="contact">
+  <span class="h1">联系我</span>
+  <p class="profile-links">
+    <% socials.forEach(function(item, i) { %>
+      <%
+        var title = item.label || item.icon
+        var href  = item.link
+        var icon  = item.icon === 'mail' ? 'fa-solid fa-envelope'
+                  : item.icon === 'rss'  ? 'fa-solid fa-rss'
+                  : 'fa-brands fa-' + item.icon
+      %>
+      <a class="icon" href="<%- url_for(href) %>" aria-label="<%- title %>" title="<%- title %>">
+        <i class="<%= icon %>"></i>
+      </a><% if (i < socials.length - 1) { %><span class="profile-sep">·</span><% } %>
+    <% }) %>
+  </p>
+</section>
+<% } %>

@@ -1,0 +1,12 @@
+# 首页「在做的东西」列表，改这里就会同步到首页
+- name: 阿豆的小站
+  url: /
+  desc: 你现在看到的这个站点，基于 Hexo + Cactus 主题改造的个人单页。
+
+- name: 家庭媒体库
+  url: /archives/
+  desc: 用 1Panel + Docker 跑 Jellyfin，把散落的电影和照片收进一个入口。
+
+- name: 踩坑笔记
+  url: /archives/
+  desc: 把折腾过程中的命令、报错和解决办法随手记下来，方便下次翻。

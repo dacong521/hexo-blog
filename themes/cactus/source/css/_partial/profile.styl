@@ -1,0 +1,188 @@
+// ============================================================
+// 首页「个人单页」的自定义样式
+// 想改颜色/间距，直接在这里调；主题原有配色变量见 _colors/dark.styl
+// ============================================================
+
+// 中文环境下给等宽字体补上中文字体回退
+body
+  font-family: "Menlo", "Meslo LG", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", monospace
+
+// ---- 头部：头像 + 自我介绍 ----
+.profile-head
+  display: flex
+  align-items: center
+  gap: 1.75rem
+  margin-top: .85rem
+  margin-bottom: 1.6rem
+
+  @media (max-width: 540px)
+    flex-direction: column
+    align-items: flex-start
+    gap: 1rem
+
+.profile-avatar
+  flex: 0 0 auto
+  width: 104px
+  height: 104px
+  border: 2px solid $color-accent-1
+  border-radius: 50%
+  background: $color-background-code
+  object-fit: cover
+  box-shadow: 0 0 0 6px rgba(43, 188, 138, .07)
+
+.profile-intro
+  min-width: 0
+
+.profile-prompt
+  margin: 0 0 .3rem
+  color: $color-accent-1
+  font-size: .78rem
+  letter-spacing: .08em
+  opacity: .85
+
+.profile-name
+  margin: 0
+  color: $color-text
+  font-size: 2rem
+  font-weight: 700
+  line-height: 1.25
+  letter-spacing: .02em
+
+.profile-role
+  margin: .45rem 0 0
+  color: $color-accent-1
+  font-size: .82rem
+  letter-spacing: .06em
+
+.profile-tagline
+  margin: .4rem 0 0
+  color: $color-meta
+  font-size: .9rem
+  text-align: left
+
+.profile-status
+  display: flex
+  align-items: center
+  gap: .5rem
+  margin: .8rem 0 0
+  color: $color-meta
+  font-size: .78rem
+
+.profile-dot
+  flex: 0 0 auto
+  width: 7px
+  height: 7px
+  border-radius: 50%
+  background: $color-accent-1
+  animation: profile-pulse 2.2s ease-in-out infinite
+
+@keyframes profile-pulse
+  0%
+    box-shadow: 0 0 0 0 rgba(43, 188, 138, .55)
+  70%
+    box-shadow: 0 0 0 9px rgba(43, 188, 138, 0)
+  100%
+    box-shadow: 0 0 0 0 rgba(43, 188, 138, 0)
+
+// ---- 按钮 ----
+.profile-actions
+  display: flex
+  flex-wrap: wrap
+  gap: .6rem
+  margin-bottom: .5rem
+
+.content a.profile-btn
+  display: inline-block
+  padding: .36rem .95rem
+  border: 1px solid $color-accent-1
+  border-radius: 4px
+  background: none
+  color: $color-accent-1
+  font-size: .82rem
+
+  &:hover
+    background: rgba(43, 188, 138, .12)
+    background-image: none
+    color: $color-accent-1
+
+.content a.profile-btn-ghost
+  border-color: $color-border
+  color: $color-meta
+
+  &:hover
+    border-color: $color-text
+    background: none
+    color: $color-text
+
+// ---- 各个小标题区块 ----
+.profile-section
+  margin-top: .6rem
+
+  .h1
+    margin-top: 2.2rem
+
+.profile-bio
+  color: $color-text
+
+  p
+    margin-bottom: .75rem
+
+// 「最近在做什么」
+.profile-now
+  margin: .6rem 0 0
+  padding: 0
+  list-style: none
+
+  li
+    margin-bottom: .45rem
+    color: $color-text
+    list-style: none
+    line-height: 1.7
+
+    &:before
+      content: "▸"
+      margin-right: .5rem
+      color: $color-accent-1
+
+// 技能标签
+.profile-chips
+  display: flex
+  flex-wrap: wrap
+  gap: .45rem
+  margin-top: .7rem
+
+  .chip
+    padding: 2px 9px
+    border: 1px dotted $color-border
+    border-radius: 4px
+    background: $color-background-code
+    color: $color-accent-3
+    font-size: .78rem
+
+    &:hover
+      border-color: $color-accent-1
+      color: $color-accent-1
+
+// 联系我
+.profile-links
+  margin: .6rem 0 0
+  color: $color-meta
+
+  a.icon
+    margin-right: 0
+    color: $color-accent-1
+    font-size: 1.3rem
+    vertical-align: middle
+
+    &:hover
+      color: $color-link
+
+.profile-sep
+  margin: 0 .5rem
+  color: $color-border
+  font-size: .9rem
+  vertical-align: middle
+
+.profile-muted
+  color: $color-meta
+  font-size: .85rem
