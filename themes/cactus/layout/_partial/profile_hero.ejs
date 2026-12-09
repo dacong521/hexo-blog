@@ -1,0 +1,27 @@
+<%
+  var profile = site.data.profile || {}
+  var isAbout = (typeof about !== 'undefined' && about)
+%>
+<section class="profile-head">
+  <% if (profile.avatar) { %>
+    <img class="profile-avatar" src="<%- url_for(profile.avatar) %>" alt="<%= profile.name %>">
+  <% } %>
+  <div class="profile-intro">
+    <p class="profile-prompt">~ $ whoami</p>
+    <h2 class="profile-name"><%= profile.name || config.author %></h2>
+    <% if (profile.role) { %>
+      <p class="profile-role"><%= profile.role %></p>
+    <% } %>
+    <% if (profile.tagline) { %>
+      <p class="profile-tagline"><%= profile.tagline %></p>
+    <% } %>
+    <% if (profile.status) { %>
+      <p class="profile-status"><span class="profile-dot"></span><%= profile.status %></p>
+    <% } %>
+  </div>
+</section>
+
+<div class="profile-actions">
+  <a class="profile-btn" href="<%- url_for(theme.nav.articles || '/archives/') %>">读文章</a>
+  <a class="profile-btn profile-btn-ghost" href="<%- isAbout ? url_for('/') : url_for(theme.nav.about || '/about/') %>"><%= isAbout ? '返回首页' : '关于我' %></a>
+</div>

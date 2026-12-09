@@ -1,5 +1,6 @@
 <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
   <%- partial('_partial/post/gallery') %>
+  <% if (page.show_profile) { %><%- partial('_partial/profile_hero', { about: true }) %><% } %>
   <div class="content" itemprop="articleBody">
       <% if (page.search || page.type === "search") { %>
         <%- partial('_partial/search') %>
