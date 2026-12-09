@@ -1,0 +1,7 @@
+# ---------------------------------------------------------------
+# Vercel 部署专用覆盖配置（与 _config.yml 合并使用）
+# 用法：npx hexo generate --config _config.yml,_config.vercel.yml
+# 作用：站点挂在域名根路径 /（GitHub Pages 那份用的是 /hexo-blog/ 子路径）
+# ---------------------------------------------------------
+url: https://hexo-blog.vercel.app
+root: /

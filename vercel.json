@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npx hexo generate --config _config.yml,_config.vercel.yml",
+  "outputDirectory": "public",
+  "installCommand": "npm install",
+  "cleanUrls": true
+}
