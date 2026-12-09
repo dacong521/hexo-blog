@@ -6,6 +6,7 @@
 nav:
   home: /
   articles: /archives/
+  projects: /projects/
   about: /about/
 
 # 社交媒体：icon 用 Font Awesome 名称，mail 是特例

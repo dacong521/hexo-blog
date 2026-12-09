@@ -1,12 +1,16 @@
-# 首页「在做的东西」列表，改这里就会同步到首页
+# 「项目」页（/projects/）与首页「在做的东西」共用这份数据
+# 字段：name 名称、url 链接（外链会自动新窗口打开）、desc 一句话介绍、tag 小标签（可省略）
 - name: 阿豆的小站
-  url: /
-  desc: 你现在看到的这个站点，基于 Hexo + Cactus 主题改造的个人单页。
+  url: https://blog.budian.top
+  desc: 你现在看到的这个站点，Hexo 8 + Cactus 主题，首页和个人名片都按自己的习惯改过。
+  tag: 主站
 
-- name: 家庭媒体库
-  url: /archives/
-  desc: 用 1Panel + Docker 跑 Jellyfin，把散落的电影和照片收进一个入口。
+- name: 小站镜像 · GitHub Pages
+  url: https://dacong521.github.io/hexo-blog/
+  desc: 同一份源码的备用部署，push 之后由 GitHub Actions 自动构建发布。
+  tag: 镜像
 
-- name: 踩坑笔记
-  url: /archives/
-  desc: 把折腾过程中的命令、报错和解决办法随手记下来，方便下次翻。
+- name: 源码仓库
+  url: https://github.com/dacong521/hexo-blog
+  desc: 整站源码都在这里：主题改造、个人单页模板、写作与部署配置。
+  tag: GitHub

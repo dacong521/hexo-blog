@@ -1,0 +1,23 @@
+<%
+  var projects = site.data.projects || []
+%>
+<% if (projects.length) { %>
+<div class="proj-grid">
+  <% projects.forEach(function(item) { %>
+    <%
+      var isExternal = /^https?:\/\//.test(item.url || '')
+      var href = url_for(item.url || '/')
+    %>
+    <a class="proj-card" href="<%- href %>"<% if (isExternal) { %> target="_blank" rel="noopener noreferrer"<% } %>>
+      <span class="proj-head">
+        <span class="proj-name"><%= item.name %></span>
+        <% if (item.tag) { %><span class="proj-tag"><%= item.tag %></span><% } %>
+      </span>
+      <% if (item.desc) { %><span class="proj-desc"><%= item.desc %></span><% } %>
+      <span class="proj-url"><%= item.url %></span>
+    </a>
+  <% }) %>
+</div>
+<% } else { %>
+<p class="profile-muted">还没有项目，去 <code>source/_data/projects.yml</code> 里加一条。</p>
+<% } %>

@@ -186,3 +186,56 @@ a.profile-btn-ghost
 .profile-muted
   color: $color-meta
   font-size: .85rem
+
+// ---- 项目页卡片 ----
+.proj-grid
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr))
+  gap: 1rem
+  margin-top: .6rem
+
+.content a.proj-card
+  display: flex
+  flex-direction: column
+  gap: .45rem
+  padding: .95rem 1.05rem
+  border: 1px solid $color-border
+  border-radius: 6px
+  background: rgba(255, 255, 255, .015)
+  text-decoration: none
+  transition: border-color .18s ease, transform .18s ease, background .18s ease
+
+  &:hover
+    border-color: $color-accent-1
+    background: rgba(43, 188, 138, .05)
+    transform: translateY(-2px)
+    text-decoration: none
+
+.proj-head
+  display: flex
+  align-items: center
+  gap: .5rem
+  flex-wrap: wrap
+
+.proj-name
+  color: $color-text
+  font-size: 1rem
+  font-weight: 700
+
+.proj-tag
+  padding: .1rem .45rem
+  border: 1px solid $color-border
+  border-radius: 3px
+  color: $color-meta
+  font-size: .68rem
+
+.proj-desc
+  color: $color-meta
+  font-size: .86rem
+  line-height: 1.65
+
+.proj-url
+  color: $color-accent-1
+  font-size: .74rem
+  word-break: break-all
+  opacity: .85

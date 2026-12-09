@@ -34,6 +34,9 @@
               <%- list_categories() %>
             </div>
           </div>
+        <% } else if (page.type === 'projects') { %>
+          <%- page.content %>
+          <%- partial('_partial/projects') %>
         <% } else { %>
           <%- page.content %>
         <% } %>
